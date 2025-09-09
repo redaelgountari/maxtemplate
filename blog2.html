@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaxMind Blog 2 | Insights & Tips on Digital Marketing in Morocco</title>
+    <meta name="description" content="Insights & Tips on digital marketing in Morocco: SEO, social media, web development, branding, and case studies focused on the Moroccan market.">
+    <meta name="keywords" content="digital marketing in Morocco, Casablanca SEO agency, Moroccan social media, branding Morocco, web development Morocco, SEM Morocco">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="icon" href="./imgs/LOGO_MAXMIND_BLACK.png" type="image/x-icon">
+
+    <style>
+        .tag { transition: all .2s ease; }
+        .tag:hover { background: #01acb6; color: #fff; }
+        .card { transition: transform .25s ease, box-shadow .25s ease; }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(2,6,23,.08); }
+        .blur-hero { background: radial-gradient(60% 60% at 50% 0%, rgba(1,172,182,.15), transparent 70%), linear-gradient(180deg, rgba(0,0,0,.85), rgba(0,0,0,.65)); }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="imgs/LOGO_MAXMIND_WHITE.png" alt="MaxMind" class="h-10 w-auto">
+                <span class="font-bold tracking-tight text-slate-900">MaxMind Blog</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6 text-sm">
+                <a href="index.html#services" class="text-slate-600 hover:text-cyan-600">Services</a>
+                <a href="index.html#projects" class="text-slate-600 hover:text-cyan-600">Projets</a>
+                <a href="index.html#contact" class="text-slate-600 hover:text-cyan-600">Contact</a>
+                <a href="blog.html" class="text-slate-600 hover:text-cyan-600">Blog</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1) Hero -->
+    <section class="relative text-white">
+        <div class="absolute inset-0 blur-hero"></div>
+        <div class="max-w-7xl mx-auto px-6 py-16 relative">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-6xl font-extrabold">Insights & Tips on Digital Marketing in Morocco</h1>
+                <p class="mt-4 text-lg text-slate-200">Stay updated with the latest trends in digital marketing, SEO, social media, and web development.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2) Categories / Topics -->
+    <section class="py-10 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap gap-3">
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="all">All</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="marketing">Digital Marketing & Strategy</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="seo">SEO & SEM</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="social">Social Media Management</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="dev">Web Development & Mobile Apps</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="branding">Branding & Design</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="business">Business Tools & Case Studies</button>
+            </div>
+        </div>
+    </section>
+    <section class="py-10">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-10">
+            <!-- 4) Latest Posts -->
+            <main class="lg:col-span-2">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-2xl font-bold">Latest Posts</h2>
+                    <div class="flex items-center gap-3">
+                        <input id="search" type="search" placeholder="Search..." class="px-3 py-2 border border-slate-200 rounded-lg text-sm">
+                        <select id="sort" class="px-3 py-2 border border-slate-200 rounded-lg text-sm">
+                            <option value="new">Newest</option>
+                            <option value="popular">Popular</option>
+                            <option value="relevant">Relevant</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="posts" class="grid sm:grid-cols-2 gap-6">
+                    <!-- Example cards (copy/extend as needed) -->
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200 p-0" data-cat="seo" data-pop="87" data-date="2025-08-20">
+                        <img src="./imgs/story4.jpg" alt="SEO Best Practices" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">SEO • 8 min</div>
+                            <h3 class="font-semibold mt-1">SEO Best Practices for Moroccan Websites</h3>
+                            <p class="text-sm text-slate-600 mt-2">From technical SEO to Arabic/French content—local tips that work.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200" data-cat="social" data-pop="65" data-date="2025-08-10">
+                        <img src="./imgs/story5.jpg" alt="Instagram" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">Social • 5 min</div>
+                            <h3 class="font-semibold mt-1">5 Tips to Grow Your Brand on Instagram in 2025</h3>
+                            <p class="text-sm text-slate-600 mt-2">Content formats, reels cadence, and community engagement.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200" data-cat="dev" data-pop="72" data-date="2025-07-28">
+                        <img src="./imgs/story6.jpg" alt="Responsive" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">Development • 6 min</div>
+                            <h3 class="font-semibold mt-1">Why Every Moroccan Business Needs a Responsive Website</h3>
+                            <p class="text-sm text-slate-600 mt-2">Speed, UX, and conversions in a mobile-first market.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200" data-cat="branding" data-pop="54" data-date="2025-08-05">
+                        <img src="./imgs/story2.jpg" alt="Design Trust" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">Branding • 5 min</div>
+                            <h3 class="font-semibold mt-1">How Good Design Increases Customer Trust</h3>
+                            <p class="text-sm text-slate-600 mt-2">Visual systems that communicate reliability and quality.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                </div>
+            </main>
+
+            <!-- 5) Sidebar -->
+            <aside class="space-y-8">
+                <!-- Search -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-500"></i>
+                        <input id="sb-search" type="search" placeholder="Search articles..." class="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm">
+                    </div>
+                </div>
+                <!-- Categories -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-3">Categories</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="seo">SEO & SEM</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="social">Social Media</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="dev">Web Development</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="branding">Branding & Design</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="business">Business & Case Studies</button></li>
+                    </ul>
+                </div>
+                <!-- Popular -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-3">Most Read</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-3 items-start">
+                            <img src="./imgs/story3.jpg" class="w-14 h-14 object-cover rounded" alt="Popular">
+                            <div>
+                                <p class="font-medium leading-snug">Google Ads vs Facebook Ads: Morocco</p>
+                                <span class="text-xs text-slate-500">SEO • 7 min</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <img src="./imgs/story1.jpg" class="w-14 h-14 object-cover rounded" alt="Popular">
+                            <div>
+                                <p class="font-medium leading-snug">Local SEO: Rank in Casablanca</p>
+                                <span class="text-xs text-slate-500">SEO • 6 min</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-2">Subscribe</h3>
+                    <p class="text-sm text-slate-600">Get marketing insights weekly. Free guide inside.</p>
+                    <form class="mt-3 grid grid-cols-1 gap-2">
+                        <input type="email" id="sb-email" placeholder="Your email" class="px-3 py-2 border border-slate-200 rounded-lg text-sm" required>
+                        <button class="px-3 py-2 rounded-lg bg-gradient-to-r from-[#01acb6] to-[#EF234B] text-white text-sm">Subscribe</button>
+                        <span class="text-xs text-slate-500">We respect your privacy.</span>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- 6) Bottom CTA -->
+    <section class="py-16 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold">Need help with your digital strategy?</h2>
+            <p class="text-slate-300 mt-3">Contact Maxmind Agency today for a free consultation.</p>
+            <a href="index.html#contact" class="inline-block mt-6 px-6 py-3 rounded-xl bg-gradient-to-r from-[#01acb6] to-[#EF234B] font-medium">Request a Free Consultation</a>
+        </div>
+    </section>
+
+    <footer class="bg-[#000000] text-white">
+        <div class="max-w-7xl mx-auto px-6 py-8 flex items-center justify-between">
+            <p class="text-slate-400 text-sm">© 2025 MaxMind. Tous droits réservés.</p>
+            <div class="flex items-center gap-3">
+                <a href="index.html#contact" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 transition"><i data-lucide="mail" class="w-4 h-4"></i></a>
+                <a href="https://linkedin.com/company/maxmind" target="_blank" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 transition"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.from("section h2, section h1", { opacity:0, y:16, duration:.6, stagger:.1, scrollTrigger:{ trigger:"body", start:"top 90%" }});
+
+        // Basic client-side filtering/search/sort
+        const tags = document.querySelectorAll('[data-cat]');
+        const posts = document.querySelectorAll('#posts article');
+        const featured = document.querySelectorAll('#featured-articles [data-cat]');
+        const allCards = [...posts, ...featured];
+        document.querySelectorAll('.tag').forEach(btn=>{
+            btn.addEventListener('click',()=>{
+                const cat=btn.getAttribute('data-cat');
+                allCards.forEach(c=>{
+                    const ok = cat==='all' || c.getAttribute('data-cat')===cat;
+                    c.style.display = ok? 'block' : 'none';
+                });
+            });
+        });
+        document.getElementById('search').addEventListener('input', e=>{
+            const q = e.target.value.toLowerCase();
+            posts.forEach(p=>{
+                const txt = p.innerText.toLowerCase();
+                p.style.display = txt.includes(q)? 'block':'none';
+            });
+        });
+        document.getElementById('sort').addEventListener('change', e=>{
+            const v=e.target.value; const wrap=document.getElementById('posts');
+            const arr=[...posts];
+            if(v==='new') arr.sort((a,b)=> new Date(b.dataset.date)-new Date(a.dataset.date));
+            if(v==='popular') arr.sort((a,b)=> (b.dataset.pop|0)-(a.dataset.pop|0));
+            if(v==='relevant') arr.sort(()=>0.5-Math.random());
+            arr.forEach(n=>wrap.appendChild(n));
+        });
+    </script>
+</body>
+</html>
+
+

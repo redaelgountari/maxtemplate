@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaxMind Blog | Portfolio website, company showcase, professional design</title>
+    <meta name="description"
+        content="Découvrez comment notre portfolio website valorise la company showcase de MaxMind: professional design, UX moderne, projets innovants et réussites clients.">
+    <meta name="keywords"
+        content="portfolio website, company showcase, professional design, site vitrine, UX, UI, agence digitale Maroc, MaxMind">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="MaxMind Blog | Portfolio Website & Company Showcase">
+    <meta property="og:description"
+        content="Un professional design qui met en lumière nos projets, notre expertise et nos succès clients.">
+    <meta property="og:type" content="article">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="icon" href="./imgs/LOGO_MAXMIND_BLACK.png" type="image/x-icon">
+    <style>
+        .marquee-wrapper {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .marquee-track {
+            display: flex;
+            gap: 6vw;
+            width: max-content;
+            animation: marquee-scroll 30s linear infinite;
+        }
+
+        @keyframes marquee-scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .marquee-logo {
+            height: 8vh;
+            width: auto;
+            max-height: 72vh;
+            opacity: 0.9;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .marquee-logo:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .marquee-track {
+                gap: 10vw;
+                animation-duration: 24s;
+            }
+
+            .marquee-logo {
+                height: 6vh;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .marquee-track {
+                gap: 12vw;
+                animation-duration: 20s;
+            }
+
+            .marquee-logo {
+                height: 5.5vh;
+            }
+        }
+
+        /* Image modal sizing and animation */
+        #imageModal .modal-content {
+            width: min(90vw, 1100px);
+            max-width: none;
+            padding: 1rem;
+        }
+
+        #imageModal .modal-image {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            max-height: min(75vh, 650px);
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        #imageModal .modal-image:hover {
+            transform: scale(1.01);
+        }
+
+        @keyframes imagePop {
+            from {
+                transform: scale(0.96);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        #imageModal .modal-image.animate-in {
+            animation: imagePop 0.35s ease-out;
+        }
+        /* Shared tag and card styles for consistency */
+        .tag { transition: all .2s ease; }
+        .tag:hover { background: #01acb6 !important; color: #fff !important; }
+        .card { transition: transform .25s ease, box-shadow .25s ease; }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(2,6,23,.08); }
+    </style>
+</head>
+
+<body class="bg-white text-slate-800">
+    <!-- Top bar / Back to home -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="imgs/LOGO_MAXMIND_WHITE.png" alt="MaxMind" class="h-10 w-auto">
+                <span class="font-bold tracking-tight text-slate-900">MaxMind Blog</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6 text-sm">
+                <a href="index.html#services" class="text-slate-600 hover:text-cyan-600">Services</a>
+                <a href="index.html#projects" class="text-slate-600 hover:text-cyan-600">Projets</a>
+                <a href="index.html#contact" class="text-slate-600 hover:text-cyan-600">Contact</a>
+                <a href="blog.html"
+                    class="px-4 py-2 rounded-xl bg-gradient-to-r from-[#01acb6] to-[#EF234B] text-white font-medium">Blog</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero / Introduction -->
+    <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-6 py-20 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                Un portfolio website qui révèle l'excellence de notre company showcase
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-slate-300">
+                Chez MaxMind, notre mission est de transformer les idées en expériences digitales percutantes.
+                Mettre nos réalisations au premier plan n'est pas seulement une vitrine – c'est un engagement
+                envers la transparence, l'innovation et le professional design.
+            </p>
+            <div class="mt-8 inline-flex items-center gap-3">
+                <a href="index.html#projects"
+                    class="px-6 py-3 rounded-xl bg-white/10 border border-white/20 hover:bg-white/20 transition">Voir
+                    nos projets</a>
+                <a href="index.html#contact"
+                    class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#01acb6] to-[#EF234B] font-medium">Nous
+                    contacter</a>
+            </div>
+        </div>
+    </section>
+    <!-- <section class="py-10 bg-white">
+        <div class="max-w-7xl mx-auto px-6" id="blog-logos">
+            <div class="text-center mb-6">
+                <h2 class="text-xl md:text-2xl font-semibold text-slate-700">Ils nous font confiance</h2>
+            </div>
+            <div class="marquee-wrapper">
+                <div class="marquee-track">
+                    <img src="./imgs/LOGO_MAXMIND_WHITE.png" alt="MaxMind" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/rhmaroc.png" alt="RH Maroc" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/gipam_maroc.png" alt="Gipam Maroc" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/luxaligth.png" alt="Luxalight" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/LOGO_MAXMIND_BLACK.png" alt="MaxMind Black" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/LOGO_MAXMIND_WHITE.png" alt="MaxMind" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/rhmaroc.png" alt="RH Maroc" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/gipam_maroc.png" alt="Gipam Maroc" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/luxaligth.png" alt="Luxalight" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                    <img src="./imgs/LOGO_MAXMIND_BLACK.png" alt="MaxMind Black" class="marquee-logo"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Newsletter Signup -->
+    <!-- <section class="py-16">
+        <div class="max-w-3xl mx-auto px-6 text-center" id="blog-newsletter">
+            <h2 class="text-3xl md:text-4xl font-bold">Restez informé</h2>
+            <p class="text-slate-600 mt-3">Recevez nos articles sur le professional design, la company showcase et les
+                bonnes pratiques d'un portfolio website.</p>
+            <form class="mt-8 grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-3 max-w-2xl mx-auto">
+                <input type="email" placeholder="Votre adresse email" required
+                    class="px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500" />
+                <button type="submit"
+                    class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#01acb6] to-[#EF234B] text-white font-medium">S'abonner</button>
+            </form>
+        </div>
+    </section> -->
+
+    <!-- FAQ Accordion -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-6" id="blog-faq">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold">FAQ</h2>
+                <p class="text-slate-600 mt-3">Questions fréquentes sur notre portfolio website et nos services.</p>
+            </div>
+            <div class="space-y-4">
+                <details class="p-5 rounded-2xl bg-white border border-slate-200">
+                    <summary class="cursor-pointer font-semibold">En combien de temps livrez-vous un site portfolio ?
+                    </summary>
+                    <p class="text-slate-600 mt-2">Selon la complexité: généralement entre 3 et 8 semaines.</p>
+                </details>
+                <details class="p-5 rounded-2xl bg-white border border-slate-200">
+                    <summary class="cursor-pointer font-semibold">Proposez-vous la maintenance et les mises à jour ?
+                    </summary>
+                    <p class="text-slate-600 mt-2">Oui, nous offrons des plans de maintenance et d'optimisation.</p>
+                </details>
+                <details class="p-5 rounded-2xl bg-white border border-slate-200">
+                    <summary class="cursor-pointer font-semibold">Pouvez-vous améliorer un site existant ?</summary>
+                    <p class="text-slate-600 mt-2">Absolument, audit UX/tech, refonte partielle ou complète.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+     <section class="py-10 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap gap-3">
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="all">All</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="marketing">Digital Marketing & Strategy</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="seo">SEO & SEM</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="social">Social Media Management</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="dev">Web Development & Mobile Apps</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="branding">Branding & Design</button>
+                <button class="tag px-4 py-2 rounded-full bg-slate-100 text-slate-700" data-cat="business">Business Tools & Case Studies</button>
+            </div>
+        </div>
+    </section>
+    <section class="py-10">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-10">
+            <!-- 4) Latest Posts -->
+            <main class="lg:col-span-2">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-2xl font-bold">Latest Posts</h2>
+                    <div class="flex items-center gap-3">
+                        <input id="search" type="search" placeholder="Search..." class="px-3 py-2 border border-slate-200 rounded-lg text-sm">
+                        <select id="sort" class="px-3 py-2 border border-slate-200 rounded-lg text-sm">
+                            <option value="new">Newest</option>
+                            <option value="popular">Popular</option>
+                            <option value="relevant">Relevant</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="posts" class="grid sm:grid-cols-2 gap-6">
+                    <!-- Example cards (copy/extend as needed) -->
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200 p-0" data-cat="seo" data-pop="87" data-date="2025-08-20">
+                        <img src="/imgs/opure.png" alt="SEO Best Practices" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">SEO • 8 min</div>
+                            <h3 class="font-semibold mt-1">SEO Best Practices for Moroccan Websites</h3>
+                            <p class="text-sm text-slate-600 mt-2">From technical SEO to Arabic/French content—local tips that work.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200" data-cat="social" data-pop="65" data-date="2025-08-10">
+                        <img src="./imgs/story5.jpg" alt="Instagram" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">Social • 5 min</div>
+                            <h3 class="font-semibold mt-1">5 Tips to Grow Your Brand on Instagram in 2025</h3>
+                            <p class="text-sm text-slate-600 mt-2">Content formats, reels cadence, and community engagement.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200" data-cat="dev" data-pop="72" data-date="2025-07-28">
+                        <img src="./imgs/story6.jpg" alt="Responsive" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">Development • 6 min</div>
+                            <h3 class="font-semibold mt-1">Why Every Moroccan Business Needs a Responsive Website</h3>
+                            <p class="text-sm text-slate-600 mt-2">Speed, UX, and conversions in a mobile-first market.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                    <article class="card rounded-2xl overflow-hidden border border-slate-200" data-cat="branding" data-pop="54" data-date="2025-08-05">
+                        <img src="./imgs/story2.jpg" alt="Design Trust" loading="lazy" class="w-full aspect-[4/3] object-cover">
+                        <div class="p-5">
+                            <div class="text-xs text-slate-500">Branding • 5 min</div>
+                            <h3 class="font-semibold mt-1">How Good Design Increases Customer Trust</h3>
+                            <p class="text-sm text-slate-600 mt-2">Visual systems that communicate reliability and quality.</p>
+                            <button class="mt-3 px-3 py-2 text-sm rounded-lg bg-slate-900 text-white">Read More</button>
+                        </div>
+                    </article>
+                </div>
+            </main>
+
+            <!-- 5) Sidebar -->
+            <aside class="space-y-8">
+                <!-- Search -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-500"></i>
+                        <input id="sb-search" type="search" placeholder="Search articles..." class="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm">
+                    </div>
+                </div>
+                <!-- Categories -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-3">Categories</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="all">All</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="seo">SEO & SEM</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="social">Social Media</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="dev">Web Development</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="branding">Branding & Design</button></li>
+                        <li><button class="tag px-3 py-1 rounded bg-slate-100" data-cat="business">Business & Case Studies</button></li>
+                    </ul>
+                </div>
+                <!-- Popular -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-3">Most Read</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-3 items-start">
+                            <img src="./imgs/story3.jpg" class="w-14 h-14 object-cover rounded" alt="Popular">
+                            <div>
+                                <p class="font-medium leading-snug">Google Ads vs Facebook Ads: Morocco</p>
+                                <span class="text-xs text-slate-500">SEO • 7 min</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <img src="./imgs/story1.jpg" class="w-14 h-14 object-cover rounded" alt="Popular">
+                            <div>
+                                <p class="font-medium leading-snug">Local SEO: Rank in Casablanca</p>
+                                <span class="text-xs text-slate-500">SEO • 6 min</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-2">Subscribe</h3>
+                    <p class="text-sm text-slate-600">Get marketing insights weekly. Free guide inside.</p>
+                    <form class="mt-3 grid grid-cols-1 gap-2">
+                        <input type="email" id="sb-email" placeholder="Your email" class="px-3 py-2 border border-slate-200 rounded-lg text-sm" required>
+                        <button class="px-3 py-2 rounded-lg bg-gradient-to-r from-[#01acb6] to-[#EF234B] text-white text-sm">Subscribe</button>
+                        <span class="text-xs text-slate-500">We respect your privacy.</span>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </section>
+    <!-- Tech Stack Grid -->
+    <section class="py-16">
+        <div class="max-w-6xl mx-auto px-6" id="blog-stack">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold">Notre Stack</h2>
+                <p class="text-slate-600 mt-3">Des technologies modernes pour des expériences fiables et rapides.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl border border-slate-200 text-center will-change-transform">
+                    <i data-lucide="code" class="w-6 h-6 mx-auto text-cyan-600"></i>
+                    <h4 class="mt-3 font-semibold">Frontend</h4>
+                    <p class="text-sm text-slate-600">React, Vue, Tailwind</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-slate-200 text-center will-change-transform">
+                    <i data-lucide="server" class="w-6 h-6 mx-auto text-cyan-600"></i>
+                    <h4 class="mt-3 font-semibold">Backend</h4>
+                    <p class="text-sm text-slate-600">Node, Laravel</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-slate-200 text-center will-change-transform">
+                    <i data-lucide="database" class="w-6 h-6 mx-auto text-cyan-600"></i>
+                    <h4 class="mt-3 font-semibold">Data</h4>
+                    <p class="text-sm text-slate-600">MySQL, Analytics</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-slate-200 text-center will-change-transform">
+                    <i data-lucide="shield" class="w-6 h-6 mx-auto text-cyan-600"></i>
+                    <h4 class="mt-3 font-semibold">Qualité</h4>
+                    <p class="text-sm text-slate-600">Tests, Sécurité</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Timeline -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-6" id="blog-process">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">Notre Processus</h2>
+                <p class="text-slate-600 mt-3">Une méthodologie claire pour livrer des résultats mesurables.</p>
+            </div>
+            <div class="relative">
+                <div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-slate-200 hidden md:block"></div>
+                <div class="space-y-8">
+                    <div class="md:grid md:grid-cols-2 md:gap-10 items-center">
+                        <div class="md:text-right">
+                            <h3 class="font-semibold text-slate-800">Découverte</h3>
+                            <p class="text-slate-600 text-sm">Ateliers, objectifs, KPI, contraintes techniques.</p>
+                        </div>
+                        <div class="md:text-left">
+                            <div class="p-5 rounded-2xl bg-white border border-slate-200">Brief, vision produit et
+                                roadmap initiale.</div>
+                        </div>
+                    </div>
+                    <div class="md:grid md:grid-cols-2 md:gap-10 items-center">
+                        <div class="md:text-right order-2 md:order-1">
+                            <div class="p-5 rounded-2xl bg-white border border-slate-200">Wireframes, design system,
+                                prototypes.</div>
+                        </div>
+                        <div class="md:text-left order-1 md:order-2">
+                            <h3 class="font-semibold text-slate-800">Design</h3>
+                            <p class="text-slate-600 text-sm">UI/UX axé conversion et accessibilité.</p>
+                        </div>
+                    </div>
+                    <div class="md:grid md:grid-cols-2 md:gap-10 items-center">
+                        <div class="md:text-right">
+                            <h3 class="font-semibold text-slate-800">Développement</h3>
+                            <p class="text-slate-600 text-sm">Stack moderne, bonnes pratiques, QA.</p>
+                        </div>
+                        <div class="md:text-left">
+                            <div class="p-5 rounded-2xl bg-white border border-slate-200">CI/CD, tests, performance et
+                                sécurité.</div>
+                        </div>
+                    </div>
+                    <div class="md:grid md:grid-cols-2 md:gap-10 items-center">
+                        <div class="md:text-right order-2 md:order-1">
+                            <div class="p-5 rounded-2xl bg-white border border-slate-200">Monitoring, itérations, A/B
+                                testing.</div>
+                        </div>
+                        <div class="md:text-left order-1 md:order-2">
+                            <h3 class="font-semibold text-slate-800">Lancement & Optimisation</h3>
+                            <p class="text-slate-600 text-sm">Amélioration continue basée sur la data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Logos Marquee -->
+
+    <!-- About the Company -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">À propos de MaxMind</h2>
+            <p class="text-slate-600 mb-6">
+                Agence digitale basée au Maroc, MaxMind accompagne les marques dans la conception, le design
+                et le développement de solutions digitales sur mesure. Notre expertise couvre le web, le mobile,
+                l'e-commerce et l'UI/UX.
+            </p>
+            <ul class="grid md:grid-cols-3 gap-4">
+                <li class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-1">Industrie</h3>
+                    <p class="text-sm text-slate-600">Technologie, design, marketing digital.</p>
+                </li>
+                <li class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-1">Expertise</h3>
+                    <p class="text-sm text-slate-600">Développement web & mobile, UI/UX, SEO.</p>
+                </li>
+                <li class="p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold mb-1">Valeurs</h3>
+                    <p class="text-sm text-slate-600">Innovation, performance, satisfaction client.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Portfolio Highlights -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-6" id="portfolio-section">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold">Études de cas mises en avant</h2>
+                    <p class="text-slate-600 mt-2">Impact mesurable, design soigné et problématiques résolues.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 rounded-full text-xs bg-slate-100 text-slate-700">Design</span>
+                    <span class="px-3 py-1 rounded-full text-xs bg-slate-100 text-slate-700">Développement</span>
+                    <span class="px-3 py-1 rounded-full text-xs bg-slate-100 text-slate-700">E‑commerce</span>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6" id="portfolio-cards">
+                <!-- Featured large card -->
+                <article
+                    class="relative md:col-span-2 rounded-3xl overflow-hidden border border-slate-200 group will-change-transform">
+                    <img src="./imgs/rhmaroc.png" alt="RH Maroc" class="w-full aspect-[16/9] object-cover"
+                        onerror="this.onerror=null;this.src='https://via.placeholder.com/1200x675?text=RH+Maroc';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8 text-white">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span
+                                class="px-2.5 py-1 text-[11px] rounded-full bg-white/10 border border-white/20">SaaS</span>
+                            <span
+                                class="px-2.5 py-1 text-[11px] rounded-full bg-white/10 border border-white/20">Recrutement</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold">RH Maroc – Plateforme de recrutement</h3>
+                        <p class="text-sm md:text-base text-slate-200 mt-2">Workflows optimisés, tableau de bord et
+                            expérience candidat simplifiée.</p>
+                        <div class="mt-4 flex flex-wrap gap-4 text-xs md:text-sm text-slate-200">
+                            <span>+38% conversions</span>
+                            <span>Core Web Vitals: Good</span>
+                            <span>SEO: +24% trafic</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Two smaller stacked cards -->
+                <div class="space-y-6">
+                    <article
+                        class="relative rounded-2xl overflow-hidden border border-slate-200 group will-change-transform">
+                        <img src="./imgs/gipam_maroc.png" alt="Gipam Maroc" class="w-full aspect-[4/3] object-cover"
+                            onerror="this.onerror=null;this.src='https://via.placeholder.com/800x600?text=Gipam+Maroc';">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent">
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h4 class="text-lg font-semibold">Gipam – Industrie</h4>
+                            <p class="text-xs text-slate-200 mt-1">Catalogue produits, demande de devis et contenus SEO.
+                            </p>
+                        </div>
+                    </article>
+                    <article
+                        class="relative rounded-2xl overflow-hidden border border-slate-200 group will-change-transform">
+                        <img src="./imgs/luxaligth.png" alt="Luxalight" class="w-full aspect-[4/3] object-cover"
+                            onerror="this.onerror=null;this.src='https://via.placeholder.com/800x600?text=Luxalight';">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent">
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h4 class="text-lg font-semibold">Luxalight – E‑commerce</h4>
+                            <p class="text-xs text-slate-200 mt-1">Checkout fluide, fiches détaillées et performance
+                                mobile.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Features -->
+    <section class="py-16">
+        <div class="max-w-6xl mx-auto px-6" id="features-section">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Ce qui rend notre portfolio website remarquable</h2>
+            <p class="text-slate-600 mb-8">Pensé pour la company showcase, construit pour la performance et la clarté.
+            </p>
+            <div class="grid md:grid-cols-2 gap-8" id="features-cards">
+                <div class="space-y-4">
+                    <div class="p-5 rounded-2xl border border-slate-200 will-change-transform">
+                        <h3 class="font-semibold">Design moderne</h3>
+                        <p class="text-sm text-slate-600">Esthétique professionnelle, typographie lisible, hiérarchie
+                            claire.</p>
+                    </div>
+                    <div class="p-5 rounded-2xl border border-slate-200 will-change-transform">
+                        <h3 class="font-semibold">Navigation intuitive</h3>
+                        <p class="text-sm text-slate-600">Structure logique, menus clairs, accès rapide aux études de
+                            cas.</p>
+                    </div>
+                    <div class="p-5 rounded-2xl border border-slate-200 will-change-transform">
+                        <h3 class="font-semibold">Responsiveness</h3>
+                        <p class="text-sm text-slate-600">Expérience homogène sur desktop, tablette et mobile.</p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-5 rounded-2xl border border-slate-200 will-change-transform">
+                        <h3 class="font-semibold">Interactivité maîtrisée</h3>
+                        <p class="text-sm text-slate-600">Animations légères, transitions fluides, focus sur le contenu.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl border border-slate-200 will-change-transform">
+                        <h3 class="font-semibold">SEO prêt</h3>
+                        <p class="text-sm text-slate-600">Balises sémantiques, méta-données, performance et
+                            accessibilité.</p>
+                    </div>
+                    <div class="p-5 rounded-2xl border border-slate-200 will-change-transform">
+                        <h3 class="font-semibold">UX orientée résultat</h3>
+                        <p class="text-sm text-slate-600">CTA clairs, parcours utilisateur optimisé, preuves sociales.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Project Highlight -->
+    <section class="py-16 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+        <div class="max-w-6xl mx-auto px-6 text-white" id="design-highlight">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold">Design Project Highlight</h2>
+                <p class="text-slate-300 mt-3">Un zoom sur un projet de design marquant, alliant créativité et
+                    performance.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="relative group rounded-3xl overflow-hidden border border-white/10 bg-white/5">
+                    <img src="design/2835 copy.png" alt="Design créatif"
+                        class="w-full object-cover transition duration-500 group-hover:scale-105"
+                        style="height: 50vh; min-height: 280px;">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-6 translate-y-6 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition">
+                        <h3 class="text-xl font-bold">Identité de marque & Direction artistique</h3>
+                        <p class="text-slate-200 text-sm mt-2">Création d'un univers visuel cohérent: palette,
+                            typographie, grilles et micro-interactions.</p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10 will-change-transform">
+                        <h4 class="font-semibold">Objectif</h4>
+                        <p class="text-slate-300 text-sm">Renforcer la perception premium de la marque avec un
+                            professional design cohérent sur tous les points de contact.</p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10 will-change-transform">
+                        <h4 class="font-semibold">Approche</h4>
+                        <p class="text-slate-300 text-sm">Systèmes de design réutilisables, hiérarchie visuelle claire,
+                            mise en scène du contenu par étapes.</p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10 will-change-transform">
+                        <h4 class="font-semibold">Résultat</h4>
+                        <p class="text-slate-300 text-sm">Un site engageant, une navigation intuitive et une hausse
+                            mesurable des conversions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Achievements -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-6" id="testimonials-section">
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Ils nous font confiance</h2>
+                    <div class="space-y-4">
+                        <blockquote class="p-5 bg-white rounded-2xl border border-slate-200 will-change-transform">
+                            <p class="text-slate-700">« MaxMind a transformé notre vision en une plateforme performante
+                                et élégante. »</p>
+                            <span class="block mt-2 text-sm text-slate-500">Directeur Marketing, RH Maroc</span>
+                        </blockquote>
+                        <blockquote class="p-5 bg-white rounded-2xl border border-slate-200 will-change-transform">
+                            <p class="text-slate-700">« Un professional design, un accompagnement sérieux, et des
+                                résultats mesurables. »</p>
+                            <span class="block mt-2 text-sm text-slate-500">CEO, Luxalight</span>
+                        </blockquote>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Chiffres clés</h2>
+                    <ul class="grid grid-cols-2 gap-4" id="stats-cards">
+                        <li class="p-5 rounded-2xl border border-slate-200 text-center will-change-transform">
+                            <div class="text-3xl font-extrabold">50+</div>
+                            <div class="text-sm text-slate-500">Projets menés</div>
+                        </li>
+                        <li class="p-5 rounded-2xl border border-slate-200 text-center will-change-transform">
+                            <div class="text-3xl font-extrabold">100%</div>
+                            <div class="text-sm text-slate-500">Satisfaction</div>
+                        </li>
+                        <li class="p-5 rounded-2xl border border-slate-200 text-center will-change-transform">
+                            <div class="text-3xl font-extrabold">5+</div>
+                            <div class="text-sm text-slate-500">Années d'expertise</div>
+                        </li>
+                        <li class="p-5 rounded-2xl border border-slate-200 text-center will-change-transform">
+                            <div class="text-3xl font-extrabold">24/7</div>
+                            <div class="text-sm text-slate-500">Support</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-6 text-center" id="cta-section">
+            <h2 class="text-3xl md:text-4xl font-bold">Prêt à sublimer votre company showcase ?</h2>
+            <p class="text-slate-600 mt-4">Construisons ensemble un portfolio website qui inspire confiance et génère
+                des résultats.</p>
+            <div class="mt-8 inline-flex items-center gap-3">
+                <a href="index.html#contact"
+                    class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#01acb6] to-[#EF234B] text-white font-medium">Démarrer
+                    votre projet</a>
+                <a href="index.html#projects"
+                    class="px-6 py-3 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50">Explorer le
+                    portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+     <footer class="bg-[#000000] text-white relative" style="z-index: 100; position: relative;">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <section class="py-8 bg-black p-5">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="marquee-wrapper">
+                        <div class="marquee-track">
+                            <img src="./imgs/LOGO_MAXMIND_WHITE.png" alt="MaxMind" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/rhmaroc.png" alt="RH Maroc" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/gipam_maroc.png" alt="Gipam Maroc" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/luxaligth.png" alt="Luxalight" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/LOGO_MAXMIND_BLACK.png" alt="MaxMind Black" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <!-- duplicate for seamless loop -->
+                            <img src="./imgs/LOGO_MAXMIND_WHITE.png" alt="MaxMind" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/rhmaroc.png" alt="RH Maroc" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/gipam_maroc.png" alt="Gipam Maroc" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/luxaligth.png" alt="Luxalight" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                            <img src="./imgs/LOGO_MAXMIND_BLACK.png" alt="MaxMind Black" class="marquee-logo"
+                                onerror="this.onerror=null;this.src='https://via.placeholder.com/160x60?text=Logo';">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <br>
+            <!-- Main Footer Content -->
+            <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-4 mb-4">
+                <!-- Company Info -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center space-x-3 mb-2">
+                        <img src="imgs/LOGO_MAXMIND_WHITE.png" alt="MaxMind Logo" class="h-5 w-auto">
+                    </div>
+
+                    <p class="text-slate-300 mb-2 leading-relaxed text-xs">
+                        Votre partenaire technologique de confiance pour transformer vos idées en solutions digitales
+                        exceptionnelles.
+                    </p>
+
+                    <!-- Contact Info -->
+                    <div class="space-y-3">
+                        <div class="flex items-center text-slate-300">
+                            <i data-lucide="mail" class="w-4 h-4 mr-3 text-[#01acb6]"></i>
+                            <span class="text-sm">contact@maxmind.ma</span>
+                        </div>
+                        <div class="flex items-center text-slate-300">
+                            <i data-lucide="phone" class="w-4 h-4 mr-3 text-[#01acb6]"></i>
+                            <span class="text-sm">+212 5 22 XX XX XX</span>
+                        </div>
+                        <div class="flex items-center text-slate-300">
+                            <i data-lucide="map-pin" class="w-4 h-4 mr-3 text-[#01acb6]"></i>
+                            <span class="text-sm">Casablanca, Maroc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-white">Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#services"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">Développement
+                                Web</a></li>
+                        <li><a href="#services"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">Applications
+                                Mobile</a></li>
+                        <li><a href="#services"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">E-commerce</a>
+                        </li>
+                        <li><a href="#services"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">Design
+                                UI/UX</a></li>
+                        <li><a href="#services"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">SEO &
+                                Marketing</a></li>
+                    </ul>
+                </div>
+
+                <!-- Entreprise -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-white">Entreprise</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#about"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">À
+                                propos</a></li>
+                        <li><a href="#projects"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">Nos
+                                projets</a></li>
+                        <li><a href="#about"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">Équipe</a>
+                        </li>
+                        <li><a href="#contact"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">Carrières</a>
+                        </li>
+                        <li><a href="#projects"
+                                class="text-slate-300 hover:text-[#01acb6] transition-colors duration-300 text-sm">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Localisation MaxMind -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-white">Notre Localisation</h3>
+                    <div class="bg-slate-800 rounded-lg overflow-hidden border border-slate-700">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4172.511986204663!2d-7.6334459288526!3d33.552025481445746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d3d71082704b%3A0x7208176912e231c0!2sMaxmind%20Digital%20Agency!5e0!3m2!1sfr!2sma!4v1755005183125!5m2!1sfr!2sma"
+                            width="100%" height="200" style="border:0; pointer-events: auto;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full" tabindex="0">
+                        </iframe>
+                        <div class="p-3 bg-slate-800">
+                            <p class="text-slate-300 text-sm">
+                                <i data-lucide="map-pin" class="w-4 h-4 inline mr-2 text-[#01acb6]"></i>
+                                MaxMind Digital Agency, Casablanca
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="border-t border-slate-700 pt-4 mb-4">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Restez informé</h3>
+                        <p class="text-slate-300">
+                            Recevez nos dernières actualités et conseils tech directement dans votre boîte mail.
+                        </p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <input type="email" placeholder="Votre adresse email"
+                            class="flex-1 px-4 py-3 bg-slate-800 border border-[#01acb6]/50 rounded-xl text-white placeholder-slate-400 focus:ring-2 focus:ring-[#01acb6] focus:border-[#01acb6]">
+                        <button
+                            class="px-6 py-3 bg-gradient-to-r from-[#01acb6] to-[#EF234B] rounded-xl font-medium hover:scale-105 transition-transform duration-300 shadow-lg hover:shadow-[#01acb6]/30">
+                            S'abonner
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-slate-700 pt-3">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-2">
+                    <!-- Copyright -->
+                    <div class="text-slate-400 text-sm text-center md:text-left">
+                        <p>&copy; 2025 MaxMind. Tous droits réservés.</p>
+                        <div class="flex items-center justify-center md:justify-start space-x-4 mt-2">
+                            <a href="mailto:contact@maxmind.ma?subject=Mentions légales"
+                                class="hover:text-[#01acb6] transition-colors">Mentions légales</a>
+                            <span>•</span>
+                            <a href="mailto:contact@maxmind.ma?subject=Politique de confidentialité"
+                                class="hover:text-[#01acb6] transition-colors">Politique de confidentialité</a>
+                            <span>•</span>
+                            <a href="mailto:contact@maxmind.ma?subject=CGV"
+                                class="hover:text-[#01acb6] transition-colors">CGV</a>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="flex items-center space-x-4">
+                        <a href="https://facebook.com/maxmind" target="_blank"
+                            class="p-3 bg-slate-800 rounded-xl text-slate-300 hover:text-blue-500 hover:bg-slate-700 transition-all duration-300 hover:scale-110">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://twitter.com/maxmind" target="_blank"
+                            class="p-3 bg-slate-800 rounded-xl text-slate-300 hover:text-sky-400 hover:bg-slate-700 transition-all duration-300 hover:scale-110">
+                            <i data-lucide="twitter" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/maxmind" target="_blank"
+                            class="p-3 bg-slate-800 rounded-xl text-slate-300 hover:text-blue-600 hover:bg-slate-700 transition-all duration-300 hover:scale-110">
+                            <i data-lucide="linkedin" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://instagram.com/maxmind" target="_blank"
+                            class="p-3 bg-slate-800 rounded-xl text-slate-300 hover:text-pink-500 hover:bg-slate-700 transition-all duration-300 hover:scale-110">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button id="scroll-to-top"
+            class="fixed bottom-8 right-8 p-3 bg-gradient-to-r from-[#01acb6] to-[#EF234B] rounded-full text-white shadow-lg hover:scale-110 transition-all duration-300 z-50 hover:shadow-[#01acb6]/40">
+            <i data-lucide="arrow-up" class="w-5 h-5"></i>
+        </button>
+
+        <!-- Background decoration -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-1/4 w-96 h-96 bg-[#01acb6] rounded-full mix-blend-multiply filter blur-3xl">
+            </div>
+            <div
+                class="absolute bottom-0 right-1/4 w-96 h-96 bg-[#EF234B] rounded-full mix-blend-multiply filter blur-3xl">
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        // GSAP animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero intro
+        gsap.from("header", { y: -40, opacity: 0, duration: 0.6, ease: "power2.out" });
+        gsap.from("section:nth-of-type(1) h1, section:nth-of-type(1) p, section:nth-of-type(1) a", {
+            opacity: 0,
+            y: 20,
+            duration: 0.8,
+            stagger: 0.12,
+            ease: "power2.out"
+        });
+
+        // Portfolio cards reveal
+        gsap.from("#portfolio-section h2, #portfolio-section p", {
+            scrollTrigger: { trigger: "#portfolio-section", start: "top 80%" },
+            opacity: 0,
+            y: 20,
+            duration: 0.6,
+            stagger: 0.1
+        });
+        gsap.from("#portfolio-cards article", {
+            scrollTrigger: { trigger: "#portfolio-cards", start: "top 85%" },
+            opacity: 0,
+            y: 24,
+            duration: 0.7,
+            stagger: 0.15,
+            ease: "power2.out"
+        });
+
+        // Features cards reveal
+        gsap.from("#features-section h2, #features-section p", {
+            scrollTrigger: { trigger: "#features-section", start: "top 80%" },
+            opacity: 0,
+            y: 20,
+            duration: 0.6,
+            stagger: 0.1
+        });
+        gsap.from("#features-cards .will-change-transform", {
+            scrollTrigger: { trigger: "#features-cards", start: "top 85%" },
+            opacity: 0,
+            y: 24,
+            duration: 0.6,
+            stagger: 0.12
+        });
+
+        // Design highlight section
+        gsap.from("#design-highlight h2, #design-highlight p", {
+            scrollTrigger: { trigger: "#design-highlight", start: "top 80%" },
+            opacity: 0,
+            y: 18,
+            duration: 0.6,
+            stagger: 0.08
+        });
+        gsap.from("#design-highlight .group, #design-highlight .bg-white\\/5", {
+            scrollTrigger: { trigger: "#design-highlight", start: "top 75%" },
+            opacity: 0,
+            y: 26,
+            duration: 0.7,
+            stagger: 0.15
+        });
+
+        // Testimonials & stats
+        gsap.from("#testimonials-section h2", {
+            scrollTrigger: { trigger: "#testimonials-section", start: "top 85%" },
+            opacity: 0,
+            y: 18,
+            duration: 0.6
+        });
+        gsap.from("#testimonials-section blockquote", {
+            scrollTrigger: { trigger: "#testimonials-section", start: "top 75%" },
+            opacity: 0,
+            y: 22,
+            duration: 0.6,
+            stagger: 0.15
+        });
+        gsap.from("#stats-cards li", {
+            scrollTrigger: { trigger: "#stats-cards", start: "top 85%" },
+            opacity: 0,
+            y: 20,
+            duration: 0.6,
+            stagger: 0.1
+        });
+
+        // CTA
+        gsap.from("#cta-section h2, #cta-section p, #cta-section a", {
+            scrollTrigger: { trigger: "#cta-section", start: "top 85%" },
+            opacity: 0,
+            y: 20,
+            duration: 0.6,
+            stagger: 0.12
+        });
+
+        // New sections animations
+        gsap.from("#blog-logos h2", {
+            scrollTrigger: { trigger: "#blog-logos", start: "top 85%" },
+            opacity: 0, y: 16, duration: 0.5
+        });
+        gsap.from("#blog-process .p-5", {
+            scrollTrigger: { trigger: "#blog-process", start: "top 80%" },
+            opacity: 0, y: 22, duration: 0.6, stagger: 0.12
+        });
+        gsap.from("#blog-stack .will-change-transform", {
+            scrollTrigger: { trigger: "#blog-stack", start: "top 85%" },
+            opacity: 0, y: 20, duration: 0.6, stagger: 0.1
+        });
+        gsap.from("#blog-faq details", {
+            scrollTrigger: { trigger: "#blog-faq", start: "top 85%" },
+            opacity: 0, y: 18, duration: 0.6, stagger: 0.08
+        });
+        gsap.from("#blog-newsletter h2, #blog-newsletter p, #blog-newsletter form", {
+            scrollTrigger: { trigger: "#blog-newsletter", start: "top 85%" },
+            opacity: 0, y: 18, duration: 0.6, stagger: 0.1
+        });
+    </script>
+    <script>
+        lucide.createIcons();
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.from("section h2, section h1", { opacity:0, y:16, duration:.6, stagger:.1, scrollTrigger:{ trigger:"body", start:"top 90%" }});
+
+        // Basic client-side filtering/search/sort
+        const tags = document.querySelectorAll('[data-cat]');
+        const posts = document.querySelectorAll('#posts article');
+        const featured = document.querySelectorAll('#featured-articles [data-cat]');
+        const allCards = [...posts, ...featured];
+        document.querySelectorAll('.tag').forEach(btn=>{
+            btn.addEventListener('click',()=>{
+                const cat=btn.getAttribute('data-cat');
+                allCards.forEach(c=>{
+                    const ok = cat==='all' || c.getAttribute('data-cat')===cat;
+                    c.style.display = ok? 'block' : 'none';
+                });
+            });
+        });
+        document.getElementById('search').addEventListener('input', e=>{
+            const q = e.target.value.toLowerCase();
+            posts.forEach(p=>{
+                const txt = p.innerText.toLowerCase();
+                p.style.display = txt.includes(q)? 'block':'none';
+            });
+        });
+        document.getElementById('sort').addEventListener('change', e=>{
+            const v=e.target.value; const wrap=document.getElementById('posts');
+            const arr=[...posts];
+            if(v==='new') arr.sort((a,b)=> new Date(b.dataset.date)-new Date(a.dataset.date));
+            if(v==='popular') arr.sort((a,b)=> (b.dataset.pop|0)-(a.dataset.pop|0));
+            if(v==='relevant') arr.sort(()=>0.5-Math.random());
+            arr.forEach(n=>wrap.appendChild(n));
+        });
+    </script>
+</body>
+
+</html>
